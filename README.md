@@ -65,7 +65,6 @@ Social media users often struggle to gauge the tone and relatability of their ca
 ```
 anticringe-bot/
 │
-├── README.md
 ├── Anticringe_Bot.ipynb          # Main notebook (EDA + training + Gradio UI)
 └── AntiCringe_Dataset.csv        # Labeled captions dataset
 ```
